@@ -1,6 +1,6 @@
 ! Homepage: https://konspiratori.sk
 ! Title: konspiratori.sk filter list
-! Last change: 2026-11-21T12:57:15Z
+! Last change: 2026-12-09T00:57:48Z
 ! GitHub repository: https://github.com/pduchnovsky/konspiratori-sk-blocklist
 ! Note: This is an unofficial blocklist not related to the creators of konspiratori.sk
 !
@@ -296,6 +296,7 @@
 ||christianitas.sk^
 ||dennikn.news^
 ||magazin1.sk^
+||tvorba.net^
 ||koalafeed.com^
 ||slovensky-vecernik.sk^
 ||gancovky.sk^
